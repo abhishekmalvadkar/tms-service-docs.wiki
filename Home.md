@@ -1,3 +1,3 @@
 Welcome to the tms-service-docs wiki!
 
-[TMS High Level Architecture](https://excalidraw.com/#json=ocM9a1qRTRz1mW-cHGkNW,NlX2SVqUeNkI4ks2aeEulA)
+[TMS High Level Architecture](https://excalidraw.com/#json=l1d2ysaFGsJh_DS5qCWQ8,K65VNSMVLPg_qcLEKjAZXg)
