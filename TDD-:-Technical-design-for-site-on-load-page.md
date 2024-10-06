@@ -1,0 +1,1 @@
+[Technical design for site on load page](https://excalidraw.com/#json=a2Ou5a859PxTET2lto5gh,bWwmB2RFhC2WaGgBf682Vw)
