@@ -6,3 +6,4 @@ Welcome to the tms-service-docs wiki!
 
 [Verify account screen](https://excalidraw.com/#json=R719ezufZkJU65h7bFRzU,6Ez0lqGPUfH_qv12e2o7nw)
 
+[Verify account success screen](https://excalidraw.com/#json=3g5AakXB74Umf_eBz5SY8,YuAFsL0jHEHE-7mqyVKYDA)
