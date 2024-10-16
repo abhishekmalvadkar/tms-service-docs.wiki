@@ -4,3 +4,5 @@ Welcome to the tms-service-docs wiki!
 
 [Create an account screen](https://excalidraw.com/#json=GpWUqAdKGeQwRTPEgrdUX,VCxV0Ip0KFkyq_0wgRIj4Q)
 
+[Verify account screen](https://excalidraw.com/#json=R719ezufZkJU65h7bFRzU,6Ez0lqGPUfH_qv12e2o7nw)
+
